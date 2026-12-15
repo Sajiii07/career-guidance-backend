@@ -46,7 +46,8 @@ public class SecurityConfig {
 
         config.setAllowedOrigins(List.of(
             "http://localhost:5173",
-            "http://localhost:4000"
+            "http://localhost:4000",
+            "https://career-guidance-frontend-sage.vercel.app"
         ));
 
         config.setAllowedMethods(List.of(
