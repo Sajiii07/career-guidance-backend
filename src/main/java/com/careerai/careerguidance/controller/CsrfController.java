@@ -1,3 +1,4 @@
+
 package com.careerai.careerguidance.controller;
 
 import org.springframework.security.web.csrf.CsrfToken;
@@ -8,7 +9,7 @@ import org.springframework.web.bind.annotation.RestController;
 public class CsrfController {
 
     @GetMapping("/api/csrf")
-    public void getCsrfToken(CsrfToken csrfToken) {
-        csrfToken.getToken();
+    public CsrfToken getCsrfToken(CsrfToken csrfToken) {
+        return csrfToken;
     }
 }
