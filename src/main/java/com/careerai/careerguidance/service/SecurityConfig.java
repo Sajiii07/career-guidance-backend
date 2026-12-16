@@ -140,7 +140,7 @@ public class SecurityConfig {
                 HttpServletResponse response,
                 Supplier<CsrfToken> csrfToken) {
 
-            this.xor.handle(request, response, csrfToken);
+            this.plain.handle(request, response, csrfToken);
             csrfToken.get();
         }
 
